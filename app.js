@@ -49,6 +49,11 @@ app.post('/series', (req, res) => {
     res.json(series)
 })
 
+
+app.get('/erro', (req, res) => {
+    throw new Error('Erro simulado para teste')
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
